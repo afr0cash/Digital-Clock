@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Day 14</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="clock-container">
+        <div class="clock-header">
+            <h1 class="app-title">Digital Clock</h1>
+            <p class="app-subtitle">Real-time digital display</p>
+        </div>
+        
+        <div class="clock-display">
+            <div class="time-section">
+                <div class="time-display" id="timeDisplay">
+                    <span class="time-digit" id="hours">00</span>
+                    <span class="time-separator">:</span>
+                    <span class="time-digit" id="minutes">00</span>
+                    <span class="time-separator">:</span>
+                    <span class="time-digit" id="seconds">00</span>
+                </div>
+                <div class="am-pm" id="amPm">AM</div>
+            </div>
+            
+            <div class="date-section">
+                <div class="date-display" id="dateDisplay">
+                    <span class="day-name" id="dayName">Monday</span>
+                    <span class="date-separator">•</span>
+                    <span class="month" id="month">January</span>
+                    <span class="day" id="day">01</span>
+                    <span class="date-separator">•</span>
+                    <span class="year" id="year">2024</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="clock-controls">
+            <button class="control-btn" id="formatToggle">
+                <span class="btn-icon">🕐</span>
+                <span class="btn-text">24H</span>
+            </button>
+            <button class="control-btn" id="themeToggle">
+                <span class="btn-icon">🌙</span>
+                <span class="btn-text">Dark</span>
+            </button>
+        </div>
+        
+        <div class="clock-footer">
+            <div class="timezone-info">
+                <span class="timezone-label">Timezone:</span>
+                <span class="timezone-value" id="timezone">Local Time</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
